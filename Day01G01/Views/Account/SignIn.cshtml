@@ -1,0 +1,79 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Sign In</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+        .centered-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 20px 0;
+        }
+        .welcome-section {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    @* Start Header *@
+    <header>
+         <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="btn btn-primary m-2" href="/Home/Index">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="btn btn-warning m-2" href="/Home/Privacy">Privacy</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="btn btn-success m-2" href="/Home/About">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="btn btn-info m-2" href="/Home/Contact">Contact Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="btn btn-secondary m-2" href="/Account/SignIn">Sign In</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="btn btn-danger m-2" href="/Account/Register">Register</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    @* End Header *@
+
+    @* Start Body *@
+    <div class="centered-content">
+        <div class="welcome-section" style="background-color: #007BFF; color: white; padding: 20px;">
+            <h2>Sign In</h2>
+            <form class="mt-4" style="max-width: 400px; margin: 0 auto;">
+                <div class="mb-3">
+                    <label for="username" class="form-label">Username</label>
+                    <input type="text" class="form-control" id="username" placeholder="Enter username" />
+                </div>
+                <div class="mb-3">
+                    <label for="password" class="form-label">Password</label>
+                    <input type="password" class="form-control" id="password" placeholder="Enter password" />
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Sign In</button>
+            </form>
+        </div>
+    </div>
+    @* End Body *@
+
+    @* Start Footer *@
+    <footer class="text-center py-3" style="background-color: #6C757D; color: white;">
+        <p>CopyRights © Route 2025</p>
+    </footer>
+    @* End Footer *@
+</body>
+</html>
